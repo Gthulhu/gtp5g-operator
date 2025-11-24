@@ -125,7 +125,7 @@ sudo ./test-local.sh
 詳細的開發流程與實作細節請參考：
 - [開發日誌 Step 11](docs/blog/gtp5g-operator-dev-log.md#step-11-解析-trace_pipe-並發送-nr-gnb-pid-到-gthulhu-api-server)
 - [實作總結文件](IMPLEMENTATION.md)
-- [Blog] (https://free5gc.org/blog/20251126/20251126/)
+- [Blog](https://free5gc.org/blog/20251126/20251126/)
 
 ## 參考資料
 
